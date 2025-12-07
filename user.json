@@ -1,0 +1,44 @@
+{
+    "users": [
+        {
+            "name": "weather",
+            "email": "ram@gmail.com",
+            "password": "$2y$10$EpwknjHXrjun9\/0f5y3yse0pJQ46jBa3ZhB8JoSUwmcBNsABlILd2"
+        },
+        {
+            "name": "ram",
+            "email": "ram@gmail.com",
+            "password": "$2y$10$1vLShR53nDiFqqJXWN2nzui4C59KU85aPvblvb8mOqtqh2B6QiCya"
+        },
+        {
+            "name": "mika",
+            "email": "u@gmail.com",
+            "password": "$2y$10$36O4DS27h1vcb1qi92Bb5Orna5WBETR.nSfVtmZtuL3c0VcICEAcu"
+        },
+        {
+            "name": "mika",
+            "email": "u@gmail.com",
+            "password": "$2y$10$PK9JJaWPhtszoeprLWgL0udSTT3zMneIwLVefo\/XJigmJOIeitvN6"
+        },
+        {
+            "name": "mika",
+            "email": "u@gmail.com",
+            "password": "$2y$10$zPM9Aziex84.5ZPh09le9Ol.k00Mrabf17setUcJto4ZC9QBl48cG"
+        },
+        {
+            "name": "mika",
+            "email": "u@gmail.com",
+            "password": "$2y$10$2W4PsG2TqGLzCSCzcvprUu.nlrEL.dH.tRPAVX.VgeN2J2We0\/xku"
+        },
+        {
+            "name": "mika",
+            "email": "u@gmail.com",
+            "password": "$2y$10$HIxjgKZftAN3Ij3W7kLxoepVdPB3iiYppbv5ZABE2qstmjZGyBUGe"
+        },
+        {
+            "name": "mika",
+            "email": "u@gmail.com",
+            "password": "$2y$10$S5swzKIgk0.F\/HaJ8FlGm.nJbIFyfRNx6BO2RwOL3\/5cZA\/cBfHb."
+        }
+    ]
+}
